@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Picker</title>
+</head>
+<body>
+<h1> welcome to movie picker!</h1>
+<h2>Chose the genre you want to see:</h2>
+
+<form method="post">
+    <select name="genre">
+        <option value="Comedy">"Comedy</option>
+        <option value="Adventure">"Adventure</option>
+        <option value="Romance">"Romance</option>
+        <option value="Action">"Action</option>
+    </select>
+
+        <button type="submit">Find a Movie</button>
+</form>
+{% if selected_movie %}
+    <h2>Your movie for tonight:</h2>
+    <h3>{{ selected_movie }}</h3>
+{% elif request.method == 'POST' %}
+    <h2>No movies found for this genre.</h2>
+{% endif %}
+
+
+</body>
+</html>

@@ -1,6 +1,6 @@
+import random
 
 from flask import Flask, render_template, request
-import random
 
 movies = [
     {"name": "Home Alone", "year": 1990, "genre": "Comedy"},

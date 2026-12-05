@@ -21,6 +21,7 @@
 {% if selected_movie %}
     <h2>Your movie for tonight:</h2>
     <h3>{{ selected_movie }}</h3>
+    <img src="{{ url_for('static', filename='images/' + selected_image) }}" alt="{{ selected_movie }}" width="250">
 {% elif request.method == 'POST' %}
     <h2>No movies found for this genre.</h2>
 {% endif %}
